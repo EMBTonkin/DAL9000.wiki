@@ -1,8 +1,12 @@
 
 `<?xml version='1.0' encoding='UTF-8'?> `
+
 `<drg xmlns='http://www.FR.awesomethread.com'> //change to DRG thread once we make it`
+
 `  <Family>`
+
 `  <title>Master Demo Group</title> `
+
 `  <Dragon>`
 `    <id>an ID number</id>`
 `    <name>Name in string form with consistant capitalization</name>`
