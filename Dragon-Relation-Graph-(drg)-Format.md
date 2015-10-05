@@ -1,13 +1,49 @@
-Here's how things are currently formatted in those files that you get when you save something.
-This is for developers.  DO NOT edit files directly in an attempt to change your dragon's stats.
-
-
-
-\<int ID\>,\<string Name\>, \<int generation\>, ((\<int space separated parent IDs\>) (\<int space separated grandparent IDs\>) (\<int and so on\>) (\<int and so on\>) (\<int and so on\>)), ((\<int space separated children IDs\>) (\<int space separated grandchildren IDs\>) (\<int and so on\>) (\<int and so on\>) (\<int and so on\>)), \<bol Exalt status\>, \<bol sex\>, \<string space separated color names\>, \<string space separated gene names\>, \<string comments/notes\>
-
-Notes
-each dragon gets it's own line
-generation is generation within the clan, not overall generation on FR.
-Replace all parenthisis with the corresponding square brackets, this wiki markup does not like them.
-Exalt status is True if exalted, false if not.  
-Sex is True is Female, False if Male.
+<?xml version='1.0' encoding='UTF-8'?> 
+<drg xmlns='http://www.FR.awesomethread.com'> //change to DRG thread once we make it
+  <Family>
+  <title>Master Demo Group</title> 
+  <Dragon>
+    <id>an ID number</id>
+    <name>Name in string form with consistant capitalization</name>
+    <parents>Space seperated ID numbers</parents> 
+    <children>Space seperated ID numbers</children>
+    
+    <exalted>Boolian where false means not exaulted</exalted>
+    <matingType>Boolian where false means not male</matingType>
+    
+    <species>String of the exact species name, with capitals (EG: 'Spiral')</species> 
+    <primary>A color name followed by a space followed by a gene name, both capitalized (EG: 'Caribbean Iridescent')</primary>
+    <secondary>Same as Above</secondary>
+    <tertiary>Same as Above</tertiary>
+    
+     //do Macs, PCs, and Linux use the same filepath format? I think they do.  I hope they do.  I'll find out in the morning.
+    <comment>Your text here.  Whatever you like.  Probably a string.  Rar!</comment>
+    
+    
+    <DAL9000> // here is some stuff my program would have.
+      <image>Filepath to the image</image>
+      <gen>number saying what level of the grid the dragon is on</gen>// I could calculate this on the fly every time, I suppose.
+      
+      <anestors2>Space seperated ID numbers</anestors2>
+      <anestors3>Space seperated ID numbers</anestors3>
+      <anestors4>Space seperated ID numbers</anestors4>
+      <anestors5>Space seperated ID numbers</anestors5>
+      
+      <decendants2>Space seperated ID numbers</decendants2>
+      <decendants3>Space seperated ID numbers</decendants3>
+      <decendants4>Space seperated ID numbers</decendants4>
+      <decendants5>Space seperated ID numbers</decendants5>
+      
+      <xPos>number</xPos>// for if you want to permantently move the dragon around.  I could go without this, but I think my program would be cooler if you had it.
+      <yPos>number</yPos>
+    </DAL9000>
+  </Dragon>
+  
+  <Dragon>
+    More dragon.  As many dragon as you like.  EVEN FIVE WHOLE DRAGON.
+  </Dragon>
+  
+  </Family>
+  
+  
+</drg>
